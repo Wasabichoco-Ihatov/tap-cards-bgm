@@ -1,0 +1,138 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "levels": [
+    {
+      "lv": 1,
+      "name": "入門・基礎1",
+      "words": [
+        { "jp": "猫", "en": "Cat", "pos": "名詞" },
+        { "jp": "犬", "en": "Dog", "pos": "名詞" },
+        { "jp": "本", "en": "Book", "pos": "名詞" },
+        { "jp": "水", "en": "Water", "pos": "名詞" },
+        { "jp": "木", "en": "Tree", "pos": "名詞" },
+        { "jp": "花", "en": "Flower", "pos": "名詞" },
+        { "jp": "りんご", "en": "Apple", "pos": "名詞" },
+        { "jp": "車", "en": "Car", "pos": "名詞" },
+        { "jp": "家", "en": "House", "pos": "名詞" },
+        { "jp": "学校", "en": "School", "pos": "名詞" },
+        { "jp": "太陽", "en": "Sun", "pos": "名詞" },
+        { "jp": "月", "en": "Moon", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 2,
+      "name": "入門・基礎2",
+      "words": [
+        { "jp": "駅", "en": "Station", "pos": "名詞" },
+        { "jp": "音楽", "en": "Music", "pos": "名詞" },
+        { "jp": "食べる", "en": "Eat", "pos": "動詞" },
+        { "jp": "走る", "en": "Run", "pos": "動詞" },
+        { "jp": "友達", "en": "Friend", "pos": "名詞" },
+        { "jp": "時間", "en": "Time", "pos": "名詞" },
+        { "jp": "映画", "en": "Movie", "pos": "名詞" },
+        { "jp": "電話", "en": "Phone", "pos": "名詞" },
+        { "jp": "手紙", "en": "Letter", "pos": "名詞" },
+        { "jp": "病院", "en": "Hospital", "pos": "名詞" },
+        { "jp": "空港", "en": "Airport", "pos": "名詞" },
+        { "jp": "公園", "en": "Park", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 3,
+      "name": "初級・日常1",
+      "words": [
+        { "jp": "予定", "en": "Schedule", "pos": "名詞" },
+        { "jp": "準備する", "en": "Prepare", "pos": "動詞" },
+        { "jp": "文化", "en": "Culture", "pos": "名詞" },
+        { "jp": "経験", "en": "Experience", "pos": "名詞" },
+        { "jp": "約束", "en": "Promise", "pos": "名詞" },
+        { "jp": "改善する", "en": "Improve", "pos": "動詞" }
+      ]
+    },
+    {
+      "lv": 4,
+      "name": "TOEIC 400",
+      "words": [
+        { "jp": "会議", "en": "Meeting", "pos": "名詞" },
+        { "jp": "顧客", "en": "Customer", "pos": "名詞" },
+        { "jp": "領収書", "en": "Receipt", "pos": "名詞" },
+        { "jp": "予約", "en": "Reservation", "pos": "名詞" },
+        { "jp": "荷物", "en": "Baggage", "pos": "名詞" },
+        { "jp": "請求書", "en": "Invoice", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 5,
+      "name": "TOEIC 500",
+      "words": [
+        { "jp": "契約", "en": "Contract", "pos": "名詞" },
+        { "jp": "応募する", "en": "Apply", "pos": "動詞" },
+        { "jp": "部門", "en": "Department", "pos": "名詞" },
+        { "jp": "設備", "en": "Facility", "pos": "名詞" },
+        { "jp": "給与", "en": "Salary", "pos": "名詞" },
+        { "jp": "昇進", "en": "Promotion", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 6,
+      "name": "TOEIC 600",
+      "words": [
+        { "jp": "予算", "en": "Budget", "pos": "名詞" },
+        { "jp": "承認する", "en": "Approve", "pos": "動詞" },
+        { "jp": "提出する", "en": "Submit", "pos": "動詞" },
+        { "jp": "効率的", "en": "Efficient", "pos": "形容詞" },
+        { "jp": "方針", "en": "Policy", "pos": "名詞" },
+        { "jp": "維持する", "en": "Maintain", "pos": "動詞" }
+      ]
+    },
+    {
+      "lv": 7,
+      "name": "TOEIC 700",
+      "words": [
+        { "jp": "交渉する", "en": "Negotiate", "pos": "動詞" },
+        { "jp": "収益", "en": "Revenue", "pos": "名詞" },
+        { "jp": "補償する", "en": "Compensate", "pos": "動詞" },
+        { "jp": "在庫", "en": "Inventory", "pos": "名詞" },
+        { "jp": "委任する", "en": "Delegate", "pos": "動詞" },
+        { "jp": "規制", "en": "Regulation", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 8,
+      "name": "TOEIC 800",
+      "words": [
+        { "jp": "合併", "en": "Merger", "pos": "名詞" },
+        { "jp": "暫定的な", "en": "Tentative", "pos": "形容詞" },
+        { "jp": "準拠する", "en": "Comply", "pos": "動詞" },
+        { "jp": "義務的な", "en": "Mandatory", "pos": "形容詞" },
+        { "jp": "配当", "en": "Dividend", "pos": "名詞" },
+        { "jp": "余剰", "en": "Surplus", "pos": "名詞" }
+      ]
+    },
+    {
+      "lv": 9,
+      "name": "TOEIC 900",
+      "words": [
+        { "jp": "軽減する", "en": "Mitigate", "pos": "動詞" },
+        { "jp": "精査する", "en": "Scrutinize", "pos": "動詞" },
+        { "jp": "実行可能な", "en": "Viable", "pos": "形容詞" },
+        { "jp": "急増", "en": "Surge", "pos": "名詞" },
+        { "jp": "停滞", "en": "Stagnation", "pos": "名詞" },
+        { "jp": "払拭する", "en": "Dispel", "pos": "動詞" }
+      ]
+    },
+    {
+      "lv": 10,
+      "name": "TOEIC 900+",
+      "words": [
+        { "jp": "遍在する", "en": "Ubiquitous", "pos": "形容詞" },
+        { "jp": "統合する", "en": "Consolidate", "pos": "動詞" },
+        { "jp": "不可欠な", "en": "Indispensable", "pos": "形容詞" },
+        { "jp": "迅速化する", "en": "Expedite", "pos": "動詞" },
+        { "jp": "包括的な", "en": "Comprehensive", "pos": "形容詞" },
+        { "jp": "矛盾する", "en": "Contradict", "pos": "動詞" }
+      ]
+    }
+  ]
+}
