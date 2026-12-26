@@ -1,11 +1,11 @@
 {
-version: "1.0.0",
-updatedAt: "2026-12-26",
-levels: [
+"version": "1.0.0",
+"updatedAt": "2026-12-26",
+"levels": [
 {
-lv: 1,
-name: "入門・基礎1",
-words: [
+"lv": 1,
+"name": "入門・基礎1",
+"words": [
 { "jp": "猫", "en": "Cat", "pos": "名詞" },
 { "jp": "犬", "en": "Dog", "pos": "名詞" },
 { "jp": "本", "en": "Book", "pos": "名詞" },
@@ -109,9 +109,9 @@ words: [
 ]
 },
 {
-lv: 2,
-name: "入門・基礎2",
-words: [
+"lv": 2,
+"name": "入門・基礎2",
+"words": [
 { "jp": "駅", "en": "Station", "pos": "名詞" },
 { "jp": "音楽", "en": "Music", "pos": "名詞" },
 { "jp": "食べる", "en": "Eat", "pos": "動詞" },
@@ -215,9 +215,9 @@ words: [
 ]
 },
 {
-lv: 3,
-name: "初級・日常1",
-words: [
+"lv": 3,
+"name": "初級・日常1",
+"words": [
 { "jp": "予定", "en": "Schedule", "pos": "名詞" },
 { "jp": "準備する", "en": "Prepare", "pos": "動詞" },
 { "jp": "文化", "en": "Culture", "pos": "名詞" },
@@ -321,9 +321,9 @@ words: [
 ]
 },
 {
-lv: 4,
-name: "TOEIC 400",
-words: [
+"lv": 4,
+"name": "TOEIC 400",
+"words": [
 { "jp": "会議", "en": "Meeting", "pos": "名詞" },
 { "jp": "顧客", "en": "Customer", "pos": "名詞" },
 { "jp": "領収書", "en": "Receipt", "pos": "名詞" },
@@ -427,9 +427,9 @@ words: [
 ]
 },
 {
-lv: 5,
-name: "TOEIC 500",
-words: [
+"lv": 5,
+"name": "TOEIC 500",
+"words": [
 { "jp": "契約", "en": "Contract", "pos": "名詞" },
 { "jp": "応募する", "en": "Apply", "pos": "動詞" },
 { "jp": "部門", "en": "Department", "pos": "名詞" },
@@ -533,9 +533,9 @@ words: [
 ]
 },
 {
-lv: 6,
-name: "TOEIC 600",
-words: [
+"lv": 6,
+"name": "TOEIC 600",
+"words": [
 { "jp": "予算", "en": "Budget", "pos": "名詞" },
 { "jp": "承認する", "en": "Approve", "pos": "動詞" },
 { "jp": "提出する", "en": "Submit", "pos": "動詞" },
@@ -639,9 +639,9 @@ words: [
 ]
 },
 {
-lv: 7,
-name: "TOEIC 700",
-words: [
+"lv": 7,
+"name": "TOEIC 700",
+"words": [
 { "jp": "交渉する", "en": "Negotiate", "pos": "動詞" },
 { "jp": "収益", "en": "Revenue", "pos": "名詞" },
 { "jp": "補償する", "en": "Compensate", "pos": "動詞" },
@@ -745,9 +745,9 @@ words: [
 ]
 },
 {
-lv: 8,
-name: "TOEIC 800",
-words: [
+"lv": 8,
+"name": "TOEIC 800",
+"words": [
 { "jp": "合併", "en": "Merger", "pos": "名詞" },
 { "jp": "暫定的な", "en": "Tentative", "pos": "形容詞" },
 { "jp": "準拠する", "en": "Comply", "pos": "動詞" },
@@ -851,9 +851,9 @@ words: [
 ]
 },
 {
-lv: 9,
-name: "TOEIC 900",
-words: [
+"lv": 9,
+"name": "TOEIC 900",
+"words": [
 { "jp": "軽減する", "en": "Mitigate", "pos": "動詞" },
 { "jp": "精査する", "en": "Scrutinize", "pos": "動詞" },
 { "jp": "実行可能な", "en": "Viable", "pos": "形容詞" },
@@ -957,9 +957,9 @@ words: [
 ]
 },
 {
-lv: 10,
-name: "TOEIC 900+",
-words: [
+"lv": 10,
+"name": "TOEIC 900+",
+"words": [
 { "jp": "遍在する", "en": "Ubiquitous", "pos": "形容詞" },
 { "jp": "統合する", "en": "Consolidate", "pos": "動詞" },
 { "jp": "不可欠な", "en": "Indispensable", "pos": "形容詞" },
